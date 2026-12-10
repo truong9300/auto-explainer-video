@@ -1,0 +1,9 @@
+moviepy==1.0.3
+edge-tts==6.1.9
+Pillow==10.3.0
+requests==2.31.0
+numpy==1.26.4
+# Optional - v2/v3
+# google-generativeai>=0.5.0
+# faster-whisper>=1.0.0
+# torch>=2.0.0  # for MuseTalk / SadTalker lip-sync
